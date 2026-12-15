@@ -1,0 +1,5 @@
+Model,Opponent,Games,Wins,Losses,Draws,Win Rate,Loss Rate,Draw Rate,Average AI Moves,AI First Win Rate,AI Second Win Rate
+DQN V1.0,Random,1000,504,495,1,50.4,49.5,0.1,11.3,52.6,48.2
+DQN V1.0,Rule,1000,57,943,0,5.7,94.3,0.0,10.76,0.0,11.4
+DQN V2.0,Random,1000,612,386,2,61.2,38.6,0.2,11.34,62.2,60.2
+DQN V2.0,Rule,1000,1000,0,0,100.0,0.0,0.0,10.55,100.0,100.0

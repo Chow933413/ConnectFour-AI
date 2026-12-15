@@ -1,0 +1,7 @@
+{
+    "episodes": 10000,
+    "training_steps": 108733,
+    "epsilon": 0.05,
+    "gamma": 0.95,
+    "memory_size": 50000
+}
