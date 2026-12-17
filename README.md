@@ -93,3 +93,12 @@ Graphs are generated from the CSV files in `statistics/`. Run evaluation again b
 - `evaluate.py` evaluates saved models without training; `plot_statistics.py` creates graphs.
 
 Training flow: board → legal actions → DQN action → environment step → reward and next board → replay memory → neural-network update → checkpoint.
+
+## 8. Credits
+1. LIM CHIN HUI
+2. LAU YAO CHUAN
+3. LIM CHEE XUEN
+4. NORIEV SHOHRUKHJON
+5. APAPBAYEV AZAMAT
+6. MELDESH MUKHTAR
+   
